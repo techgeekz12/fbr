@@ -210,7 +210,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               poster="https://img.teckgeekz.com/fbr/vid.jpg"
               aria-hidden="true"
             >
-              <source src="https://img.teckgeekz.com/fbr/vid-fbr.mp4" type="video/mp4">
               Your browser does not support the HTML video element.
             </video>
           </div>
@@ -360,7 +359,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Founder Portrait & Milestones -->
           <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
             <div class="rounded-md overflow-hidden border border-outline-variant bg-surface-container-low">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCG9QWqjSatAq2RPnQyJWPM3OgRHr5nRtLwOkxWMBpTfD_opn1Vh3PjE-48r5Y0Khc4q9yIi-whuV85mQ4CxL0XRcydeHn4d6ZaKkujrhHdOg5OwhO0lVgDvBt8YH4dPnPJ9uysplWcKourxuUm-7zBxzNUQqTdIx8H33jbnGbuAJa-uXpNleR8JiaSwU_7q2UC1GNB84S4AQO2ot3XpRci5IXkbvZeJyS0b1Y67eYW7Zp0zdG0aoyhhtI" alt="Martyn Raby, Founder of FBR Associates" class="w-full aspect-[3/4] object-cover">
+              <img src="https://img.teckgeekz.com/fbr/person.jpg" alt="Martyn Raby, Founder of FBR Associates" class="w-full aspect-[3/4] object-cover">
               <div class="p-6 border-t border-outline-variant flex items-center justify-between">
                 <div>
                   <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Martyn Raby</h3>
@@ -645,6 +644,53 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   <script>
     (function () {
+      var overviewVideo = document.getElementById('fbr-overview-video');
+      if (overviewVideo) {
+        var videoContainer = overviewVideo.parentElement;
+        var videoSources = [
+          { width: 320, url: 'https://video-public.canva.com/VAGyUgALx1Y/v/tm2puxyuhp.mp4' },
+          { width: 480, url: 'https://video-public.canva.com/VAGyUgALx1Y/v/xgclsgyodm.mp4' },
+          { width: 640, url: 'https://video-public.canva.com/VAGyUgALx1Y/v/wiz5ysbbsf.mp4' },
+          { width: 1280, url: 'https://video-public.canva.com/VAGyUgALx1Y/v/7h2dnrc_xf.mp4' },
+          { width: 1920, url: 'https://video-public.canva.com/VAGyUgALx1Y/v/txaa0jaed6.mp4' },
+          { width: 2160, url: 'https://video-public.canva.com/VAGyUgALx1Y/v/o9cqmux7eq.mp4' },
+          { width: 3840, url: 'https://video-public.canva.com/VAGyUgALx1Y/v/kv52yxm2u4.mp4' }
+        ];
+
+        var updateVideoSource = function () {
+          var renderedWidth = videoContainer.getBoundingClientRect().width;
+          if (!renderedWidth) return;
+
+          var targetWidth = renderedWidth * (window.devicePixelRatio || 1);
+          var source = videoSources.find(function (candidate) {
+            return candidate.width >= targetWidth;
+          }) || videoSources[videoSources.length - 1];
+
+          if (overviewVideo.currentSrc === source.url || overviewVideo.src === source.url) return;
+
+          var resumeTime = overviewVideo.currentTime;
+          overviewVideo.src = source.url;
+          overviewVideo.load();
+
+          var resumePlayback = function () {
+            if (resumeTime > 0 && Number.isFinite(overviewVideo.duration)) {
+              overviewVideo.currentTime = Math.min(resumeTime, overviewVideo.duration);
+            }
+            overviewVideo.play().catch(function (error) {
+              console.warn('FBR Associates overview video could not autoplay:', error);
+            });
+          };
+
+          overviewVideo.addEventListener('loadedmetadata', resumePlayback, { once: true });
+        };
+
+        updateVideoSource();
+        if (window.ResizeObserver) {
+          new ResizeObserver(updateVideoSource).observe(videoContainer);
+        }
+        window.addEventListener('resize', updateVideoSource);
+      }
+
       var tabs = document.querySelectorAll('.testimonial-tab');
       var cards = document.querySelectorAll('.testimonial-card');
       tabs.forEach(function (tab) {
