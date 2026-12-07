@@ -1,97 +1,113 @@
-<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FBR Associates — Specialist Tax, Accounting &amp; Audit Recruitment</title>
+  <title>FBR Associates — Tax, Accounting &amp; Audit Executive Search</title>
+  <meta name="description" content="FBR Associates is a boutique US executive search firm led by Martyn Raby, connecting top Tax, Accounting, and Audit talent with leading public accounting firms.">
+  <meta property="og:title" content="FBR Associates — Tax, Accounting &amp; Audit Executive Search">
+  <meta property="og:description" content="FBR Associates is a boutique US executive search firm led by Martyn Raby, connecting top Tax, Accounting, and Audit talent with leading public accounting firms.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://img.teckgeekz.com/fbr/hero.jpg">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
-globalThis.tailwind = globalThis.tailwind || {};
-globalThis.tailwind.config = {
-  darkMode: 'class',
-  theme: {
-    extend: {
-      colors: {
-        'obsidian-black': '#000000',
-        'charcoal': '#393835',
-        'champagne-gold': '#e2be5d',
-        'antique-gold': '#c49e41',
-        'primary': '#e2be5d',
-        'on-primary': '#1C1C19',
-        'primary-container': '#3D2E00',
-        'on-primary-container': '#FFDF91',
-        'secondary': '#c49e41',
-        'on-secondary': '#1C1C19',
-        'surface': '#121210',
-        'surface-container-low': '#1C1C19',
-        'surface-container': '#262522',
-        'surface-container-high': '#393835',
-        'on-surface': '#F4F0EB',
-        'on-surface-variant': '#C9C6C2',
-        'outline': '#605E5B',
-        'outline-variant': '#393835',
-        'error': '#FF897D',
-        'on-error': '#410002',
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'obsidian-black': '#000000',
+            'charcoal': '#393835',
+            'champagne-gold': '#e2be5d',
+            'antique-gold': '#c49e41',
+            'primary': '#e2be5d',
+            'on-primary': '#1C1C19',
+            'primary-container': '#3D2E00',
+            'on-primary-container': '#FFDF91',
+            'secondary': '#c49e41',
+            'on-secondary': '#1C1C19',
+            'surface': '#121210',
+            'surface-container-low': '#1C1C19',
+            'surface-container': '#262522',
+            'surface-container-high': '#393835',
+            'on-surface': '#F4F0EB',
+            'on-surface-variant': '#C9C6C2',
+            'outline': '#605E5B',
+            'outline-variant': '#393835',
+            'error': '#FF897D',
+            'on-error': '#410002',
+          },
+          borderRadius: {
+            'none': '0px',
+            'sm': '4px',
+            'DEFAULT': '6px',
+            'md': '8px',
+            'lg': '12px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '64px',
+            'section-lg': '96px',
+            'page-margin': '32px',
+          },
+          fontFamily: {
+            'display': ['"Playfair"', 'sans-serif'],
+            'headline': ['"Playfair"', 'sans-serif'],
+            'title': ['"Albert Sans"', 'sans-serif'],
+            'body': ['"Albert Sans"', 'sans-serif'],
+            'label': ['"Albert Sans"', 'sans-serif'],
+          },
+          fontSize: {
+            'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+            'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '150ms',
+            'surface-enter': '300ms',
+          },
+          transitionDelay: {
+            'state-change': '0ms',
+            'surface-enter': '0ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+          },
+        },
       },
-      borderRadius: {
-        'none': '0px',
-        'sm': '4px',
-        'DEFAULT': '6px',
-        'md': '8px',
-        'lg': '12px',
-        'full': '9999px',
-      },
-      spacing: {
-        'gutter-xs': '4px',
-        'gutter-sm': '8px',
-        'gutter-md': '16px',
-        'gutter-lg': '24px',
-        'gutter-xl': '32px',
-        'section': '64px',
-        'section-lg': '96px',
-        'page-margin': '32px',
-      },
-      fontFamily: {
-        'display': ['"Playfair"', 'sans-serif'],
-        'headline': ['"Playfair"', 'sans-serif'],
-        'title': ['"Albert Sans"', 'sans-serif'],
-        'body': ['"Albert Sans"', 'sans-serif'],
-        'label': ['"Albert Sans"', 'sans-serif'],
-      },
-      fontSize: {
-        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
-        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
-        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
-        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
-        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
-        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
-        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
-        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
-        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
-        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
-      },
-      transitionDuration: {
-        'state-change': '150ms',
-        'surface-enter': '300ms',
-      },
-      transitionDelay: {
-        'state-change': '0ms',
-        'surface-enter': '0ms',
-      },
-      transitionTimingFunction: {
-        'state-change': 'ease-out',
-        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
-      },
-    },
-  },
-};
-if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
-</script>
-  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&amp;family=Playfair:ital,wght@0,500;0,600;0,700;1,400&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+    };
+    if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+  </script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&amp;family=Playfair:ital,wght@0,500;0,600;0,700;1,400&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+    rel="stylesheet">
   <style>
-    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+    .material-symbols-outlined,
+    .material-symbols-rounded,
+    .material-symbols-sharp,
+    .material-icons {
       display: inline-block;
+      flex-shrink: 0;
       width: 1em;
       height: 1em;
       line-height: 1 !important;
@@ -103,35 +119,43 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
   </style>
 </head>
+
 <body class="bg-surface text-on-surface font-body antialiased selection:bg-champagne-gold selection:text-on-primary">
   <div class="min-h-[1024px] flex flex-col bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
     <!-- Top Bar -->
     <header class="sticky top-0 z-50 bg-obsidian-black/95 border-b border-outline-variant">
-      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
-        <!-- Logo Placeholder -->
-        <a href="#top" class="inline-flex items-center gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold rounded-sm" aria-label="FBR Associates Home">
-          <div class="w-10 h-10 rounded-sm border border-champagne-gold bg-surface-container-low flex items-center justify-center">
-            <span class="font-display text-title-md text-champagne-gold" data-design-text-token="title-md">FBR</span>
-          </div>
-          <div class="flex flex-col">
-            <span class="font-display text-title-lg text-on-surface leading-none" data-design-text-token="title-lg">FBR Associates</span>
-            <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest mt-1" data-design-text-token="label-sm">Logo Placeholder</span>
-          </div>
+      <div
+        class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Logo -->
+        <a href="#top"
+          class="inline-flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold rounded-sm"
+          aria-label="FBR Associates Home">
+          <img src="https://img.teckgeekz.com/fbr/logo.webp" alt="FBR Associates" class="h-12 w-auto object-contain">
         </a>
 
         <!-- Navigation -->
         <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
-          <a href="#welcome" class="font-label text-label-lg text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change" data-design-text-token="label-lg">Welcome</a>
-          <a href="#testimonials" class="font-label text-label-lg text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change" data-design-text-token="label-lg">Testimonials</a>
-          <a href="#about-us" class="font-label text-label-lg text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change" data-design-text-token="label-lg">About Us</a>
-          <a href="#expanded-testimonials" class="font-label text-label-lg text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change" data-design-text-token="label-lg">Client Stories</a>
+          <a href="#welcome"
+            class="font-label text-label-lg text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change"
+            data-design-text-token="label-lg">Welcome</a>
+          <a href="#testimonials"
+            class="font-label text-label-lg text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change"
+            data-design-text-token="label-lg">Testimonials</a>
+          <a href="#about-us"
+            class="font-label text-label-lg text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change"
+            data-design-text-token="label-lg">About Us</a>
+          <a href="#expanded-testimonials"
+            class="font-label text-label-lg text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change"
+            data-design-text-token="label-lg">Client Stories</a>
         </nav>
 
         <!-- Primary Header CTA -->
         <div class="flex items-center gap-gutter-md">
           <!-- COMPONENT: button-primary -->
-          <a href="https://calendly.com/martyn-fbr-associates/new-meeting" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+          <a href="https://calendly.com/martyn-fbr-associates/new-meeting" target="_blank" rel="noopener noreferrer"
+            data-component-id="button-primary" data-component-type="button" data-component-variant="primary"
+            class="inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
             <span data-design-text-token="label-lg">Let&#39;s Talk</span>
           </a>
         </div>
@@ -143,34 +167,45 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Hero Section -->
       <section class="relative bg-obsidian-black border-b border-outline-variant overflow-hidden">
         <div class="absolute inset-0">
-          <img src="https://img.teckgeekz.com/fbr/hero.jpg" alt="Modern financial district architecture in warm dusk light" class="w-full h-full object-cover opacity-35">
-          <div class="absolute inset-0 bg-gradient-to-r from-obsidian-black via-obsidian-black/90 to-obsidian-black/40"></div>
+          <img src="https://img.teckgeekz.com/fbr/hero.jpg"
+            alt="Modern financial district architecture in warm dusk light"
+            class="w-full h-full object-cover opacity-35">
+          <div class="absolute inset-0 bg-gradient-to-r from-obsidian-black via-obsidian-black/90 to-obsidian-black/40">
+          </div>
         </div>
 
         <div class="relative max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section md:py-section-lg">
           <div class="max-w-3xl flex flex-col items-start gap-gutter-lg">
-            <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">
+            <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+              data-design-text-token="label-sm">
               Boutique US Executive Search
             </span>
 
             <!-- COMPONENT: typography-display -->
-            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display"
+              data-design-text-token="display-lg"
+              class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
               Looking for Talent that&#39;s worth the investment
             </h1>
 
-            <p class="font-body text-body-lg text-champagne-gold max-w-prose text-pretty" data-design-text-token="body-lg">
+            <p class="font-body text-body-lg text-champagne-gold max-w-prose text-pretty"
+              data-design-text-token="body-lg">
               Specialist recruitment for Tax, Accounting &amp; Audit roles
             </p>
 
             <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
               <!-- COMPONENT: button-with-icon -->
-              <a href="https://calendly.com/martyn-fbr-associates/new-meeting" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+              <a href="https://calendly.com/martyn-fbr-associates/new-meeting" target="_blank" rel="noopener noreferrer"
+                data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon"
+                class="inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
                 <span data-design-text-token="label-lg">Let&#39;s Talk</span>
               </a>
 
               <!-- COMPONENT: button-secondary -->
-              <a href="#welcome" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded border border-champagne-gold bg-transparent text-champagne-gold px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+              <a href="#welcome" data-component-id="button-secondary" data-component-type="button"
+                data-component-variant="secondary"
+                class="inline-flex items-center justify-center gap-2 rounded border border-champagne-gold bg-transparent text-champagne-gold px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
                 <span data-design-text-token="label-lg">Explore Practice</span>
               </a>
             </div>
@@ -183,33 +218,26 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
             <div class="flex flex-col gap-gutter-sm">
-              <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">Firm Overview</span>
-              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                data-design-text-token="label-sm">Firm Overview</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface"
+                data-design-text-token="headline-lg">
                 Precision Hiring in Practice
               </h2>
             </div>
-            <p class="font-body text-body-sm text-on-surface-variant max-w-md text-pretty" data-design-text-token="body-sm">
+            <p class="font-body text-body-sm text-on-surface-variant max-w-md text-pretty"
+              data-design-text-token="body-sm">
               Introducing FBR Associates&#39; partner-led search approach.
             </p>
           </div>
 
-          <div class="relative rounded-md overflow-hidden border border-outline-variant bg-surface-container-low aspect-video">
-            <img
-              src="https://img.teckgeekz.com/fbr/vid.jpg"
+          <div
+            class="relative rounded-md overflow-hidden border border-outline-variant bg-surface-container-low aspect-video">
+            <img src="https://img.teckgeekz.com/fbr/vid.jpg"
               alt="Executive boardroom preview frame for FBR Associates overview video"
-              class="absolute inset-0 w-full h-full object-cover"
-            >
-            <video
-              id="fbr-overview-video"
-              class="absolute inset-0 w-full h-full object-cover"
-              autoplay
-              muted
-              loop
-              playsinline
-              preload="auto"
-              poster="https://img.teckgeekz.com/fbr/vid.jpg"
-              aria-hidden="true"
-            >
+              class="absolute inset-0 w-full h-full object-cover">
+            <video id="fbr-overview-video" class="absolute inset-0 w-full h-full object-cover" autoplay muted loop
+              playsinline preload="auto" poster="https://img.teckgeekz.com/fbr/vid.jpg" aria-hidden="true">
               Your browser does not support the HTML video element.
             </video>
           </div>
@@ -217,30 +245,41 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- Welcome Section -->
-      <section id="welcome" class="bg-surface-container-low border-b border-outline-variant py-section md:py-section-lg">
-        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <section id="welcome"
+        class="bg-surface-container-low border-b border-outline-variant py-section md:py-section-lg">
+        <div
+          class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
           <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
-            <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">Welcome</span>
-            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+              data-design-text-token="label-sm">Welcome</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance"
+              data-design-text-token="headline-lg">
               Built on Expertise, Integrity &amp; Long-Term Partnership
             </h2>
 
             <div class="flex flex-col gap-gutter-md max-w-prose">
               <!-- COMPONENT: typography-body -->
-              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
-                FBR Associates is a boutique recruitment firm specialising in tax, audit, and accounting roles across the US.
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body"
+                data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+                FBR Associates is a boutique recruitment firm specialising in tax, audit, and accounting roles across
+                the US.
               </p>
               <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                We connect high-calibre professionals with firms that value expertise, integrity, and long-term partnership.
+                We connect high-calibre professionals with firms that value expertise, integrity, and long-term
+                partnership.
               </p>
               <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                At FBR, we value building genuine, lasting relationships — by taking the time to understand each candidate&#39;s skillset, experience and goals, we ensure every placement feels like the right fit for both the client and the candidate.
+                At FBR, we value building genuine, lasting relationships — by taking the time to understand each
+                candidate&#39;s skillset, experience and goals, we ensure every placement feels like the right fit for
+                both the client and the candidate.
               </p>
             </div>
 
             <div class="pt-gutter-sm">
               <!-- COMPONENT: button-secondary -->
-              <a href="#about-us" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded border border-champagne-gold bg-transparent text-champagne-gold px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+              <a href="#about-us" data-component-id="button-secondary" data-component-type="button"
+                data-component-variant="secondary"
+                class="inline-flex items-center justify-center gap-2 rounded border border-champagne-gold bg-transparent text-champagne-gold px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
                 <span data-design-text-token="label-lg">More about us</span>
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
               </a>
@@ -250,31 +289,40 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Practice Pillars -->
           <div class="lg:col-span-5 grid grid-cols-1 gap-gutter-md">
             <div class="rounded-md bg-surface border border-outline-variant p-6 flex items-start gap-gutter-md">
-              <span class="material-symbols-outlined text-champagne-gold text-title-lg" aria-hidden="true">account_balance</span>
+              <span class="material-symbols-outlined shrink-0 text-champagne-gold text-title-lg"
+                aria-hidden="true">account_balance</span>
               <div class="flex flex-col gap-gutter-xs">
-                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Tax Practice Search</h3>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Tax Practice
+                  Search</h3>
                 <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
-                  Federal, State &amp; Local (SALT), International, M&amp;A, and Private Client Tax leaders from Senior Manager to Equity Partner.
+                  Federal, State &amp; Local (SALT), International, M&amp;A, and Private Client Tax leaders from Senior
+                  Manager to Equity Partner.
                 </p>
               </div>
             </div>
 
             <div class="rounded-md bg-surface border border-outline-variant p-6 flex items-start gap-gutter-md">
-              <span class="material-symbols-outlined text-champagne-gold text-title-lg" aria-hidden="true">fact_check</span>
+              <span class="material-symbols-outlined shrink-0 text-champagne-gold text-title-lg"
+                aria-hidden="true">fact_check</span>
               <div class="flex flex-col gap-gutter-xs">
-                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Audit &amp; Assurance</h3>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Audit &amp;
+                  Assurance</h3>
                 <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
-                  External audit, technical accounting, and SEC reporting specialists for Top 100 and regional US public accounting firms.
+                  External audit, technical accounting, and SEC reporting specialists for Top 100 and regional US public
+                  accounting firms.
                 </p>
               </div>
             </div>
 
             <div class="rounded-md bg-surface border border-outline-variant p-6 flex items-start gap-gutter-md">
-              <span class="material-symbols-outlined text-champagne-gold text-title-lg" aria-hidden="true">handshake</span>
+              <span class="material-symbols-outlined shrink-0 text-champagne-gold text-title-lg"
+                aria-hidden="true">handshake</span>
               <div class="flex flex-col gap-gutter-xs">
-                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Accounting Advisory</h3>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Accounting
+                  Advisory</h3>
                 <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
-                  Transaction advisory, valuation, and outsourced CFO talent aligned with firm culture and long-term growth.
+                  Transaction advisory, valuation, and outsourced CFO talent aligned with firm culture and long-term
+                  growth.
                 </p>
               </div>
             </div>
@@ -287,12 +335,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
             <div class="flex flex-col gap-gutter-sm">
-              <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">Testimonials</span>
-              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                data-design-text-token="label-sm">Testimonials</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface"
+                data-design-text-token="headline-lg">
                 Trusted by Firms &amp; Candidates
               </h2>
             </div>
-            <a href="#expanded-testimonials" class="inline-flex items-center gap-2 font-label text-label-lg text-champagne-gold hover:text-on-primary-container transition-colors duration-state-change">
+            <a href="#expanded-testimonials"
+              class="inline-flex items-center gap-2 font-label text-label-lg text-champagne-gold hover:text-on-primary-container transition-colors duration-state-change">
               <span data-design-text-token="label-lg">Read full perspectives</span>
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
             </a>
@@ -300,53 +351,74 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
             <!-- COMPONENT: card-elevated -->
-            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-6 rounded-md bg-surface-container-low border border-outline-variant p-8 transition-colors duration-state-change hover:border-antique-gold">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full flex flex-col justify-between gap-6 rounded-md bg-surface-container-low border border-outline-variant p-8 transition-colors duration-state-change hover:border-antique-gold">
               <div class="flex flex-col gap-4">
                 <div class="flex items-center justify-between gap-gutter-sm">
-                  <span class="material-symbols-outlined text-champagne-gold text-headline-md" aria-hidden="true">format_quote</span>
-                  <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">Tax</span>
+                  <span class="material-symbols-outlined text-champagne-gold text-headline-md"
+                    aria-hidden="true">format_quote</span>
+                  <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                    data-design-text-token="label-sm">Tax</span>
                 </div>
                 <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
-                  &#34;Martyn took the time to understand our tax practice culture before introducing a single candidate. Every person we interviewed was a genuine contender.&#34;
+                  &#34;Martyn is fabulous. Within 24 hours, he got me a fantastic interview with a company I
+                  couldn&#39;t have chosen better. He negotiated a wonderful salary and closed the deal within a
+                  week.&#34;
                 </p>
               </div>
               <header class="border-t border-outline-variant pt-4">
-                <h3 class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md">Managing Partner, Tax</h3>
-                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Top 25 US Public Accounting Firm · New York</p>
+                <h3 class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md">SueAnn C.
+                </h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Tax Manager @
+                  The Hobbs Group PA</p>
               </header>
             </article>
 
             <!-- COMPONENT: card-elevated -->
-            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-6 rounded-md bg-surface-container-low border border-outline-variant p-8 transition-colors duration-state-change hover:border-antique-gold">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full flex flex-col justify-between gap-6 rounded-md bg-surface-container-low border border-outline-variant p-8 transition-colors duration-state-change hover:border-antique-gold">
               <div class="flex flex-col gap-4">
                 <div class="flex items-center justify-between gap-gutter-sm">
-                  <span class="material-symbols-outlined text-champagne-gold text-headline-md" aria-hidden="true">format_quote</span>
-                  <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">Audit</span>
+                  <span class="material-symbols-outlined text-champagne-gold text-headline-md"
+                    aria-hidden="true">format_quote</span>
+                  <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                    data-design-text-token="label-sm">Audit</span>
                 </div>
                 <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
-                  &#34;Unlike high-volume agencies, FBR operated with complete discretion. Martyn guided my transition to Audit Partner with clarity and candour.&#34;
+                  &#34;Martyn was absolutely amazing to work with. He helped me through each part of the process and we
+                  got the offer on the job within a week. He answered all my questions and was super quick to
+                  respond.&#34;
                 </p>
               </div>
               <header class="border-t border-outline-variant pt-4">
-                <h3 class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md">Placed Audit Partner</h3>
-                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">National Assurance Practice · Chicago</p>
+                <h3 class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md">Jessica
+                  Clark, CPA</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Audit Manager
+                  at Bee, Bergvall &amp; Co.</p>
               </header>
             </article>
 
             <!-- COMPONENT: card-elevated -->
-            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-6 rounded-md bg-surface-container-low border border-outline-variant p-8 transition-colors duration-state-change hover:border-antique-gold">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full flex flex-col justify-between gap-6 rounded-md bg-surface-container-low border border-outline-variant p-8 transition-colors duration-state-change hover:border-antique-gold">
               <div class="flex flex-col gap-4">
                 <div class="flex items-center justify-between gap-gutter-sm">
-                  <span class="material-symbols-outlined text-champagne-gold text-headline-md" aria-hidden="true">format_quote</span>
-                  <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">SALT · Tax</span>
+                  <span class="material-symbols-outlined text-champagne-gold text-headline-md"
+                    aria-hidden="true">format_quote</span>
+                  <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                    data-design-text-token="label-sm">Accounting</span>
                 </div>
                 <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
-                  &#34;When we needed a specialist SALT Director in a tight market, FBR delivered three calibrated profiles within two weeks—and our top choice accepted.&#34;
+                  &#34;I had a great experience working with Martyn throughout the hiring process. He regularly checked
+                  in on my interview progress and even after I got the job, he followed up to make sure everything was
+                  going well.&#34;
                 </p>
               </div>
               <header class="border-t border-outline-variant pt-4">
-                <h3 class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md">Head of Talent Acquisition</h3>
-                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Regional CPA &amp; Advisory Firm · Dallas</p>
+                <h3 class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md">Tiffany Do
+                </h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Manager,
+                  General Accounting &amp; Financial Analysis</p>
               </header>
             </article>
           </div>
@@ -355,37 +427,61 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- About Us Section: The FBR Journey -->
       <section id="about-us" class="bg-obsidian-black border-b border-outline-variant py-section md:py-section-lg">
-        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div
+          class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
           <!-- Founder Portrait & Milestones -->
           <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
             <div class="rounded-md overflow-hidden border border-outline-variant bg-surface-container-low">
-              <img src="https://img.teckgeekz.com/fbr/person.jpg" alt="Martyn Raby, Founder of FBR Associates" class="w-full aspect-[3/4] object-cover">
-              <div class="p-6 border-t border-outline-variant flex items-center justify-between">
+              <img src="https://img.teckgeekz.com/fbr/person.jpg" alt="Martyn Raby, Founder of FBR Associates"
+                class="w-full aspect-[3/4] object-cover">
+              <div class="p-6 border-t border-outline-variant flex items-center justify-between gap-gutter-md">
                 <div>
-                  <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Martyn Raby</h3>
-                  <p class="font-body text-body-sm text-champagne-gold" data-design-text-token="body-sm">Founder, FBR Associates</p>
+                  <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Martyn Raby
+                  </h3>
+                  <p class="font-body text-body-sm text-champagne-gold" data-design-text-token="body-sm">Founder, FBR
+                    Associates</p>
                 </div>
-                <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-widest" data-design-text-token="label-sm">Est. 2025</span>
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-widest"
+                    data-design-text-token="label-sm">Est. 2025</span>
+                  <a href="https://www.linkedin.com/in/martyn-raby-85719076/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Martyn Raby on LinkedIn"
+                    class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline-variant bg-surface-container text-champagne-gold hover:border-champagne-gold hover:bg-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                    </svg>
+                  </a>
+                </div>
               </div>
             </div>
 
             <!-- Career Timeline -->
-            <div class="rounded-md bg-surface-container-low border border-outline-variant p-6 grid grid-cols-2 gap-gutter-md">
+            <div
+              class="rounded-md bg-surface-container-low border border-outline-variant p-6 grid grid-cols-2 gap-gutter-md">
               <div class="flex flex-col gap-1">
-                <span class="font-label text-label-sm text-champagne-gold tabular-nums" data-design-text-token="label-sm">2006</span>
-                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Investment Banking Search</span>
+                <span class="font-label text-label-sm text-champagne-gold tabular-nums"
+                  data-design-text-token="label-sm">2006</span>
+                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Investment Banking
+                  Search</span>
               </div>
               <div class="flex flex-col gap-1">
-                <span class="font-label text-label-sm text-champagne-gold tabular-nums" data-design-text-token="label-sm">2016</span>
-                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Technology Specialist Markets</span>
+                <span class="font-label text-label-sm text-champagne-gold tabular-nums"
+                  data-design-text-token="label-sm">2016</span>
+                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Technology
+                  Specialist Markets</span>
               </div>
               <div class="flex flex-col gap-1">
-                <span class="font-label text-label-sm text-champagne-gold tabular-nums" data-design-text-token="label-sm">2023</span>
-                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Tax &amp; Accounting Focus</span>
+                <span class="font-label text-label-sm text-champagne-gold tabular-nums"
+                  data-design-text-token="label-sm">2023</span>
+                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Tax &amp;
+                  Accounting Focus</span>
               </div>
               <div class="flex flex-col gap-1">
-                <span class="font-label text-label-sm text-champagne-gold tabular-nums" data-design-text-token="label-sm">2025</span>
-                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">FBR Associates Launched</span>
+                <span class="font-label text-label-sm text-champagne-gold tabular-nums"
+                  data-design-text-token="label-sm">2025</span>
+                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">FBR Associates
+                  Launched</span>
               </div>
             </div>
           </div>
@@ -393,33 +489,57 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- The FBR Journey Narrative -->
           <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
             <div class="flex flex-col gap-gutter-sm">
-              <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">About Us</span>
-              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                data-design-text-token="label-sm">About Us</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface"
+                data-design-text-token="headline-lg">
                 The FBR Journey
               </h2>
             </div>
 
             <div class="flex flex-col gap-gutter-md max-w-prose">
               <p class="font-body text-body-lg text-on-surface text-pretty" data-design-text-token="body-lg">
-                Martyn Raby, Founder of FBR Associates, began his career in recruitment and executive search in 2006, working at the heart of the investment banking sector. Those early years shaped his understanding of high-performance talent, precision hiring, and the importance of long-term relationships.
+                Martyn Raby, Founder of FBR Associates, began his career in recruitment and executive search in 2006,
+                working at the heart of the investment banking sector. Those early years shaped his understanding of
+                high-performance talent, precision hiring, and the importance of long-term relationships.
               </p>
 
               <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                In 2016, Martyn transitioned into the technology sector, where he further strengthened his ability to identify specialist skillsets in fast-moving, competitive markets. By 2023, Martyn found his true passion in the world of tax and accounting recruitment, an industry where expertise, trust, and strategic alignment truly matter.
+                In 2016, Martyn transitioned into the technology sector, where he further strengthened his ability to
+                identify specialist skillsets in fast-moving, competitive markets. By 2023, Martyn found his true
+                passion in the world of tax and accounting recruitment, an industry where expertise, trust, and
+                strategic alignment truly matter.
               </p>
 
               <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                At the beginning of 2025, Martyn took the leap and launched his own boutique recruitment firm, dedicated exclusively to connecting top-tier Tax &amp; Accounting professionals with leading U.S. public accounting firms.
+                At the beginning of 2025, Martyn took the leap and launched his own boutique recruitment firm, dedicated
+                exclusively to connecting top-tier Tax &amp; Accounting professionals with leading U.S. public
+                accounting firms.
               </p>
             </div>
 
             <!-- Founder Quote -->
-            <blockquote class="rounded-md bg-surface-container-low border border-antique-gold p-8 flex flex-col gap-gutter-md">
-              <p class="font-display text-headline-md text-champagne-gold text-pretty" data-design-text-token="headline-md">
-                &#34;Today, my focus is simple: providing a personalised, high-integrity, and results-driven search experience that delivers lasting value for both candidates and clients.&#34;
+            <blockquote
+              class="rounded-md bg-surface-container-low border border-antique-gold p-8 flex flex-col gap-gutter-md">
+              <p class="font-display text-headline-md text-champagne-gold text-pretty"
+                data-design-text-token="headline-md">
+                &#34;Today, my focus is simple: providing a personalised, high-integrity, and results-driven search
+                experience that delivers lasting value for both candidates and clients.&#34;
               </p>
-              <footer class="font-label text-label-sm text-on-surface-variant uppercase tracking-widest" data-design-text-token="label-sm">
-                — Martyn Raby, Founder
+              <footer class="flex flex-wrap items-center justify-between gap-gutter-md">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-widest"
+                  data-design-text-token="label-sm">
+                  — Martyn Raby, Founder
+                </span>
+                <a href="https://www.linkedin.com/in/martyn-raby-85719076/" target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 font-label text-label-sm text-champagne-gold hover:text-on-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold rounded-sm"
+                  data-design-text-token="label-sm">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
               </footer>
             </blockquote>
           </div>
@@ -427,172 +547,393 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- Expanded Testimonials Section -->
-      <section id="expanded-testimonials" class="bg-surface-container-low border-b border-outline-variant py-section md:py-section-lg">
+      <section id="expanded-testimonials"
+        class="bg-surface-container-low border-b border-outline-variant py-section md:py-section-lg">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
             <div class="flex flex-col gap-gutter-sm">
-              <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">In Their Words</span>
-              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                data-design-text-token="label-sm">In Their Words</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface"
+                data-design-text-token="headline-lg">
                 Client &amp; Candidate Perspectives
               </h2>
             </div>
 
             <!-- Filter Tabs -->
-            <div class="inline-flex items-center rounded border border-outline-variant bg-surface p-1 gap-1" role="tablist" aria-label="Filter testimonials">
-              <button type="button" role="tab" aria-selected="true" data-filter="all" class="testimonial-tab rounded-sm px-4 py-2 font-label text-label-lg bg-primary text-on-primary transition-colors duration-state-change">
+            <div class="inline-flex flex-wrap items-center rounded border border-outline-variant bg-surface p-1 gap-1"
+              role="tablist" aria-label="Filter testimonials">
+              <button type="button" role="tab" aria-selected="true" data-filter="all"
+                class="testimonial-tab rounded-sm px-4 py-2 font-label text-label-lg bg-primary text-on-primary transition-colors duration-state-change">
                 <span data-design-text-token="label-lg">All Stories</span>
               </button>
-              <button type="button" role="tab" aria-selected="false" data-filter="client" class="testimonial-tab rounded-sm px-4 py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
-                <span data-design-text-token="label-lg">Hiring Firms</span>
+              <button type="button" role="tab" aria-selected="false" data-filter="tax"
+                class="testimonial-tab rounded-sm px-4 py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Tax</span>
               </button>
-              <button type="button" role="tab" aria-selected="false" data-filter="candidate" class="testimonial-tab rounded-sm px-4 py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
-                <span data-design-text-token="label-lg">Candidates</span>
+              <button type="button" role="tab" aria-selected="false" data-filter="audit"
+                class="testimonial-tab rounded-sm px-4 py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Audit</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="accounting"
+                class="testimonial-tab rounded-sm px-4 py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Accounting</span>
               </button>
             </div>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter-xl gap-y-gutter-xl">
             <!-- Expanded Entry 1 -->
-            <article data-category="client" class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
+            <article data-category="tax"
+              class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
               <div class="flex flex-col gap-gutter-md">
                 <div class="flex items-center justify-between gap-gutter-md">
                   <div class="inline-flex items-center gap-gutter-sm">
-                    <span class="w-8 h-8 rounded-full bg-champagne-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm" data-design-text-token="label-sm">FBR</span>
-                    <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">Tax</span>
+                    <span
+                      class="w-8 h-8 rounded-full bg-champagne-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm"
+                      data-design-text-token="label-sm">AA</span>
+                    <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                      data-design-text-token="label-sm">Tax</span>
                   </div>
-                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Boston, MA</span>
                 </div>
                 <div class="flex flex-col gap-gutter-sm">
                   <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
-                    After two unsuccessful searches with larger agencies, we engaged FBR Associates to lead our search for an International Tax Senior Manager. Martyn spent an hour with our practice leaders mapping technical requirements and cultural dynamics.
-                  </p>
-                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                    Every candidate he presented had already been thoroughly vetted—not just on technical IRC knowledge, but on client advisory presence and long-term partnership potential. We made an offer within five weeks.
+                    I had a great experience working with Martyn. He was helpful, responsive, and genuinely interested
+                    in finding the right opportunity for me. He kept me informed throughout the process and made
+                    everything easy. I really appreciate his help and would definitely recommend him to anyone looking
+                    for a new opportunity in accounting.
                   </p>
                 </div>
               </div>
               <footer class="flex flex-col gap-1">
-                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md">Testimonial by David K.</span>
-                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">National Tax Practice Leader · Top 40 US Public Accounting Firm</span>
+                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md"><a
+                    href="https://www.linkedin.com/in/arthur-avetisyan-cpa-720838bb/" target="_blank">Arthur Avetisyan,
+                    CPA</a></span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Tax
+                  Expert</span>
               </footer>
             </article>
 
             <!-- Expanded Entry 2 -->
-            <article data-category="candidate" class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
+            <article data-category="accounting"
+              class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
               <div class="flex flex-col gap-gutter-md">
                 <div class="flex items-center justify-between gap-gutter-md">
                   <div class="inline-flex items-center gap-gutter-sm">
-                    <span class="w-8 h-8 rounded-full bg-antique-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm" data-design-text-token="label-sm">FBR</span>
-                    <span class="font-label text-label-sm text-antique-gold uppercase tracking-widest" data-design-text-token="label-sm">Audit</span>
+                    <span
+                      class="w-8 h-8 rounded-full bg-antique-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm"
+                      data-design-text-token="label-sm">JB</span>
+                    <span class="font-label text-label-sm text-antique-gold uppercase tracking-widest"
+                      data-design-text-token="label-sm">Accounting</span>
                   </div>
-                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">New York, NY</span>
                 </div>
                 <div class="flex flex-col gap-gutter-sm">
                   <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
-                    Moving from a Big Four firm as a Senior Manager into a mid-market partnership track is a nuanced decision. Martyn never pushed a role for the sake of a placement.
-                  </p>
-                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                    Instead, we discussed compensation structures, book-building expectations, and team culture over several months before I took a single interview. When the right firm emerged, he managed the entire process with total discretion.
+                    I had an remarkable experience working with Martyn throughout my job search. He was incredibly
+                    professional, supportive, and dedicated, and I truly appreciate the time and effort he put into
+                    helping me find the right opportunity. Martyn is not only exceptional at what he does, but also a
+                    genuinely kind and thoughtful person who goes above and beyond to help others succeed. His
+                    communication, guidance, and commitment made the entire process a positive experience. I am truly
+                    grateful for his assistance and would highly recommend Martyn to anyone looking for a recruiter who
+                    genuinely cares about his candidates and their success. Thank you, Martyn, for all your help and
+                    outstanding support!
                   </p>
                 </div>
               </div>
               <footer class="flex flex-col gap-1">
-                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md">Testimonial by Rachel M.</span>
-                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Assurance Director · Placed at Top 15 Advisory &amp; Audit Firm</span>
+                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md"><a
+                    href="https://www.linkedin.com/in/jessica-bathija-522752125/" target="_blank">Jessica
+                    Bathija</a></span>
+                <span class="font-body text-body-sm text-on-surface-variant"
+                  data-design-text-token="body-sm">Accounting</span>
               </footer>
             </article>
 
             <!-- Expanded Entry 3 -->
-            <article data-category="client" class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
+            <article data-category="audit"
+              class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
               <div class="flex flex-col gap-gutter-md">
                 <div class="flex items-center justify-between gap-gutter-md">
                   <div class="inline-flex items-center gap-gutter-sm">
-                    <span class="w-8 h-8 rounded-full bg-champagne-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm" data-design-text-token="label-sm">FBR</span>
-                    <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">Tax · M&amp;A</span>
+                    <span
+                      class="w-8 h-8 rounded-full bg-champagne-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm"
+                      data-design-text-token="label-sm">JC</span>
+                    <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                      data-design-text-token="label-sm">Audit</span>
                   </div>
-                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Austin, TX</span>
                 </div>
                 <div class="flex flex-col gap-gutter-sm">
                   <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
-                    FBR Associates understands the US public accounting landscape with remarkable depth. Martyn represented our firm to passive candidates with the professionalism and discretion we expect from our own partners.
-                  </p>
-                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                    Both professionals we hired through FBR are thriving and already mentoring junior staff across our transaction tax team.
+                    Martyn was absolutely amazing to work with. he helped me through each part of the process and we got
+                    the offer on the job within a week. Martyn is very easy to talk to, work with, and very
+                    knowledgeable. He answered all my questions and was super quick to respond. I highly recommend him
+                    for anyone in the accounting field looking for a job.
                   </p>
                 </div>
               </div>
               <footer class="flex flex-col gap-1">
-                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md">Testimonial by Jonathan S.</span>
-                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Managing Director, Transaction Tax · Boutique Tax &amp; Valuation Practice</span>
+                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md"><a
+                    href="https://www.linkedin.com/in/jessica-clark-cpa-641abb10b/" target="_blank">Jessica
+                    Clark, CPA</a></span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Audit
+                  Manager at Bee, Bergvall &amp; Co.</span>
               </footer>
             </article>
 
             <!-- Expanded Entry 4 -->
-            <article data-category="candidate" class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
+            <article data-category="accounting"
+              class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
               <div class="flex flex-col gap-gutter-md">
                 <div class="flex items-center justify-between gap-gutter-md">
                   <div class="inline-flex items-center gap-gutter-sm">
-                    <span class="w-8 h-8 rounded-full bg-surface-container-high border border-champagne-gold text-champagne-gold inline-flex items-center justify-center font-label text-label-sm" data-design-text-token="label-sm">FBR</span>
-                    <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">Accounting</span>
+                    <span
+                      class="w-8 h-8 rounded-full bg-surface-container-high border border-champagne-gold text-champagne-gold inline-flex items-center justify-center font-label text-label-sm"
+                      data-design-text-token="label-sm">TK</span>
+                    <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                      data-design-text-token="label-sm">Accounting</span>
                   </div>
-                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">San Francisco, CA</span>
                 </div>
                 <div class="flex flex-col gap-gutter-sm">
                   <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
-                    Having worked at the same firm for nearly 14 years, I found myself at a crossroads in my career and unsure of what the next step should be. Upon initially reaching out to Martyn, it quickly became clear that he is exceptionally well-connected within the market.
+                    I highly recommend Martyn. He was incredibly helpful throughout the entire process and ultimately
+                    helped me find a great new opportunity. His communication was excellent - he was responsive,
+                    transparent, and kept me informed every step of the way.
                   </p>
-                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                    He took the time to understand not only my technical skillset but also my longer-term goals, preparing me thoroughly for partner conversations and negotiating an arrangement that matched my family&#39;s priorities.
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty"
+                    data-design-text-token="body-md">
+                    What I appreciated most was how strongly he advocated for me. He took the time to understand what I
+                    was looking for, represented my experience and expectations well, and genuinely had my best
+                    interests in mind throughout the process.
+                  </p>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty"
+                    data-design-text-token="body-md">
+                    He made the job search much easier and less stressful, and I’m very grateful for his support. I
+                    would absolutely recommend him to anyone looking for a recruiter who is professional, communicative,
+                    and truly invested in helping his candidates succeed.
                   </p>
                 </div>
               </div>
               <footer class="flex flex-col gap-1">
-                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md">Testimonial by Claire V.</span>
-                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Senior Tax Manager, PCS · West Coast CPA &amp; Wealth Advisory</span>
+                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md"><a
+                    href="https://www.linkedin.com/in/tatyana-k-22a675152/" target="_blank">Tatyana
+                    K.</a></span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">MS in
+                  Accounting</span>
               </footer>
             </article>
 
             <!-- Expanded Entry 5 -->
-            <article data-category="client" class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
+            <article data-category="accounting"
+              class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
               <div class="flex flex-col gap-gutter-md">
                 <div class="flex items-center justify-between gap-gutter-md">
                   <div class="inline-flex items-center gap-gutter-sm">
-                    <span class="w-8 h-8 rounded-full bg-antique-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm" data-design-text-token="label-sm">FBR</span>
-                    <span class="font-label text-label-sm text-antique-gold uppercase tracking-widest" data-design-text-token="label-sm">Audit</span>
+                    <span
+                      class="w-8 h-8 rounded-full bg-antique-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm"
+                      data-design-text-token="label-sm">TD</span>
+                    <span class="font-label text-label-sm text-antique-gold uppercase tracking-widest"
+                      data-design-text-token="label-sm">Accounting</span>
                   </div>
-                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Chicago, IL</span>
                 </div>
                 <div class="flex flex-col gap-gutter-sm">
                   <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
-                    Martyn approaches executive search in a calm, personable, and proactive manner. He kept our managing partners informed at every stage without overwhelming us with irrelevant resumes.
+                    I had a great experience working with Martyn throughout the hiring process. He regularly checked in
+                    on my interview progress and was always willing to help and accommodate my needs. Even after I got
+                    the job, he followed up to make sure everything was going well as I started. I truly appreciate his
+                    support and thoughtfulness, and I would highly recommend him to anyone looking for a helpful and
+                    dedicated recruiter!
                   </p>
                 </div>
               </div>
               <footer class="flex flex-col gap-1">
-                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md">Testimonial by Ben C.</span>
-                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Assurance Practice Chair · Midwest Regional CPA Firm</span>
+                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md"><a
+                    href="https://www.linkedin.com/in/tiffany-do-4ab481b7/" target="_blank">Tiffany
+                    Do</a></span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Manager,
+                  General Accounting &amp; Financial Analysis</span>
               </footer>
             </article>
 
             <!-- Expanded Entry 6 -->
-            <article data-category="candidate" class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
+            <article data-category="tax"
+              class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
               <div class="flex flex-col gap-gutter-md">
                 <div class="flex items-center justify-between gap-gutter-md">
                   <div class="inline-flex items-center gap-gutter-sm">
-                    <span class="w-8 h-8 rounded-full bg-champagne-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm" data-design-text-token="label-sm">FBR</span>
-                    <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">Tax</span>
+                    <span
+                      class="w-8 h-8 rounded-full bg-champagne-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm"
+                      data-design-text-token="label-sm">CM</span>
+                    <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                      data-design-text-token="label-sm">Tax</span>
                   </div>
-                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Dallas, TX</span>
                 </div>
                 <div class="flex flex-col gap-gutter-sm">
                   <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
-                    It was a very straightforward process and Martyn prepared me for every partner meeting before and after. Most importantly, I secured the right Tax Director role in under three weeks.
+                    Martyn and I have been working together over the past few years and he recently placed me with a
+                    very good firm that helped me relocate from the Baltimore Washington area to Tennessee where I am
+                    hoping to finish my career and eventually retire in Tennessee. He is very hard working and
+                    persistent and professional. I highly recommend him to both employers and job seekers.
                   </p>
                 </div>
               </div>
               <footer class="flex flex-col gap-1">
-                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md">Testimonial by Archie A.</span>
-                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">SALT Director · National Advisory Firm</span>
+                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md"><a
+                    href="https://www.linkedin.com/in/carl-w-mankowski-cpa-mba-6b042765/" target="_blank">Carl W.
+                    Mankowski, CPA / MBA</a></span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">CPA Tax
+                  Manager</span>
+              </footer>
+            </article>
+
+            <!-- Expanded Entry 7 -->
+            <article data-category="tax"
+              class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-sm">
+                    <span
+                      class="w-8 h-8 rounded-full bg-surface-container-high border border-champagne-gold text-champagne-gold inline-flex items-center justify-center font-label text-label-sm"
+                      data-design-text-token="label-sm">JP</span>
+                    <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                      data-design-text-token="label-sm">Tax</span>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-sm">
+                  <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                    Excellent, no nonsense job recruiter. Helped me find a tax position at a premium rate.
+                  </p>
+                </div>
+              </div>
+              <footer class="flex flex-col gap-1">
+                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md"><a
+                    href="https://www.linkedin.com/in/jack-p-21716b128/" target="_blank">Jack
+                    P.</a></span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Tax
+                  Preparer skilled in tax software and forms.</span>
+              </footer>
+            </article>
+
+            <!-- Expanded Entry 8 -->
+            <article data-category="accounting"
+              class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-sm">
+                    <span
+                      class="w-8 h-8 rounded-full bg-antique-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm"
+                      data-design-text-token="label-sm">TK</span>
+                    <span class="font-label text-label-sm text-antique-gold uppercase tracking-widest"
+                      data-design-text-token="label-sm">Accounting</span>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-sm">
+                  <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                    I had a great experience working with Martyn. He was professional, responsive, and genuinely
+                    invested in helping me find the right role, not just any job. Throughout the process, he
+                    communicated clearly, provided helpful guidance, and made everything feel smooth and stress-free. I
+                    truly appreciated Martyn&#39;s support and dedication, and I’m very happy with the opportunity he
+                    helped me secure. I would highly recommend Martyn to anyone looking for a new position.
+                  </p>
+                </div>
+              </div>
+              <footer class="flex flex-col gap-1">
+                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md"><a
+                    href="https://www.linkedin.com/in/tatyana-k-22a675152/" target="_blank">Tatyana
+                    K.</a></span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">MS in
+                  Accounting</span>
+              </footer>
+            </article>
+
+            <!-- Expanded Entry 9 -->
+            <article data-category="tax"
+              class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-sm">
+                    <span
+                      class="w-8 h-8 rounded-full bg-champagne-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm"
+                      data-design-text-token="label-sm">DK</span>
+                    <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                      data-design-text-token="label-sm">Tax</span>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-sm">
+                  <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                    I am really grateful to Martyn for supporting me through my job search. He got me a great
+                    compensation and a good place to work as per our initial discussion during the job search. He was
+                    very proactive and i really appreciated his quick communication throughout the process, He also not
+                    only connected me with a great opportunity, but all provided me great support during a challenging
+                    personal time. Truly appreciate everything and would absolutely recommend working with him.
+                  </p>
+                </div>
+              </div>
+              <footer class="flex flex-col gap-1">
+                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md"><a
+                    href="https://www.linkedin.com/in/cpadk/" target="_blank">Divya
+                    Kawatra</a></span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Tax
+                  Professional</span>
+              </footer>
+            </article>
+
+            <!-- Expanded Entry 10 -->
+            <article data-category="tax"
+              class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-sm">
+                    <span
+                      class="w-8 h-8 rounded-full bg-surface-container-high border border-champagne-gold text-champagne-gold inline-flex items-center justify-center font-label text-label-sm"
+                      data-design-text-token="label-sm">MB</span>
+                    <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                      data-design-text-token="label-sm">Tax</span>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-sm">
+                  <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                    Martyn was great to work with, he was always on top of things and very responsive to any and all
+                    feedback from me. I would highly recommend him to anyone thinking about working with him!
+                  </p>
+                </div>
+              </div>
+              <footer class="flex flex-col gap-1">
+                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md"><a
+                    href="http://linkedin.com/in/matthew-borczyk-22b869242/" target="_blank">Matthew
+                    Borczyk</a></span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Tax
+                  Accountant</span>
+              </footer>
+            </article>
+
+            <!-- Expanded Entry 11 -->
+            <article data-category="tax"
+              class="testimonial-card flex flex-col justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-sm">
+                    <span
+                      class="w-8 h-8 rounded-full bg-champagne-gold text-on-primary inline-flex items-center justify-center font-label text-label-sm"
+                      data-design-text-token="label-sm">SC</span>
+                    <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                      data-design-text-token="label-sm">Tax</span>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-sm">
+                  <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                    Martyn is fabulous. Within 24 hours, he got me a fantastic interview with a company I couldn&#39;t
+                    have chosen better. He negotiated a wonderful salary and closed the deal within a week. I&#39;ll
+                    always be grateful for his help, and definitely recommend him to any professional looking for a new
+                    opportunity. Thank you, Martyn!
+                  </p>
+                </div>
+              </div>
+              <footer class="flex flex-col gap-1">
+                <span class="font-title text-title-md text-champagne-gold" data-design-text-token="title-md"><a
+                    href="https://www.linkedin.com/in/sueanncrawford/" target="_blank">SueAnn
+                    C.</a></span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Tax
+                  Manager @ The Hobbs Group PA</span>
               </footer>
             </article>
           </div>
@@ -602,10 +943,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Closing Consultation Band -->
       <section class="bg-obsidian-black py-section">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
-          <div class="rounded-md bg-surface-container-low border border-antique-gold p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
+          <div
+            class="rounded-md bg-surface-container-low border border-antique-gold p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
             <div class="flex flex-col gap-gutter-sm max-w-2xl">
-              <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest" data-design-text-token="label-sm">Start a Conversation</span>
-              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest"
+                data-design-text-token="label-sm">Start a Conversation</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance"
+                data-design-text-token="headline-lg">
                 Ready to discuss your next key hire or career move?
               </h2>
               <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
@@ -613,7 +957,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </p>
             </div>
             <!-- COMPONENT: button-with-icon -->
-            <a href="https://calendly.com/martyn-fbr-associates/new-meeting" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="shrink-0 inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+            <a href="https://calendly.com/martyn-fbr-associates/new-meeting" target="_blank" rel="noopener noreferrer"
+              data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon"
+              class="shrink-0 inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
               <span data-design-text-token="label-lg">Let&#39;s Talk</span>
             </a>
@@ -625,17 +971,37 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Footer -->
     <footer class="bg-obsidian-black border-t border-outline-variant py-gutter-xl">
-      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div
+        class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
         <div class="flex flex-col gap-1">
-          <span class="font-display text-title-lg text-champagne-gold" data-design-text-token="title-lg">FBR Associates</span>
-          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Specialist Recruitment · Tax, Accounting &amp; Audit · United States</span>
+          <span class="font-display text-title-lg text-champagne-gold" data-design-text-token="title-lg">FBR
+            Associates</span>
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Specialist
+            Recruitment · Tax, Accounting &amp; Audit · United States</span>
         </div>
 
         <div class="flex flex-wrap items-center gap-gutter-lg">
-          <a href="#welcome" class="font-body text-body-sm text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change" data-design-text-token="body-sm">Welcome</a>
-          <a href="#testimonials" class="font-body text-body-sm text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change" data-design-text-token="body-sm">Testimonials</a>
-          <a href="#about-us" class="font-body text-body-sm text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change" data-design-text-token="body-sm">The FBR Journey</a>
-          <a href="https://calendly.com/martyn-fbr-associates/new-meeting" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-champagne-gold hover:text-on-primary-container transition-colors duration-state-change" data-design-text-token="body-sm">Schedule via Calendly</a>
+          <a href="mailto:martyn@fbr-associates.com"
+            class="inline-flex items-center gap-1.5 font-body text-body-sm text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change"
+            data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-body-md text-champagne-gold" aria-hidden="true">mail</span>
+            <span>martyn@fbr-associates.com</span>
+          </a>
+          <a href="tel:+12542968360"
+            class="inline-flex items-center gap-1.5 font-body text-body-sm text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change"
+            data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-body-md text-champagne-gold" aria-hidden="true">call</span>
+            <span>+1 254 296 8360</span>
+          </a>
+          <a href="tel:+447904518154"
+            class="inline-flex items-center gap-1.5 font-body text-body-sm text-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change"
+            data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-body-md text-champagne-gold" aria-hidden="true">call</span>
+            <span>+44 7904 518 154</span>
+          </a>
+          <a href="https://calendly.com/martyn-fbr-associates/new-meeting" target="_blank" rel="noopener noreferrer"
+            class="font-body text-body-sm text-champagne-gold hover:text-on-primary-container transition-colors duration-state-change"
+            data-design-text-token="body-sm">Schedule via Calendly</a>
         </div>
       </div>
     </footer>
@@ -721,4 +1087,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </script>
 
 
-</body></html>
+</body>
+
+</html>
